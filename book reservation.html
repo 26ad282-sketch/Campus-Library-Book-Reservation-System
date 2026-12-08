@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Campus Library Book Reservation System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1 align="center">CAMPUS LIBRARY</h1>
+    <h2 align="center">Book Reservation System</h2>
+
+    <hr>
+
+    <!-- Navigation Menu -->
+    <h3>Navigation</h3>
+    <a href="#home">Home</a> |
+    <a href="#student">Student Login</a> |
+    <a href="#librarian">Librarian Login</a> |
+    <a href="#search">Search Books</a> |
+    <a href="#reservation">My Reservations</a> |
+    <a href="#manage">Manage Books</a>
+
+    <hr>
+
+    <!-- Home Section -->
+    <h2 id="home">Welcome to Our Library</h2>
+
+    <p>
+        Welcome to the Campus Library Book Reservation System.
+        Students can search for books, reserve available books
+        and track their reservation status online.
+    </p>
+    <script>
+        <input type="text"id="user_name">
+         let uname=document.getElementByid("User_name").value;
+         <input type="password" id="pwd">
+         </input>
+         let pword=document.getElementByid("pwd").value;
+         if(uname=="abc"&& pword=="xyz")
+         {
+            alert("Valid user");
+         }
+            else{
+                alert("Inavalid user");
+            }
+        
+    </script>
+
+    <hr>
+
+    <!-- Student Login -->
+    <h2 id="student">Student Login</h2>
+
+    <form>
+        <label>Username:</label>
+        <input type="text" placeholder="Enter username" required>
+        <br><br>
+
+        <label>Password:</label>
+        <input type="password" placeholder="Enter password" required>
+        <br><br>
+
+        <button type="submit">Login</button>
+        <button type="reset">Clear</button>
+    </form>
+
+    <p><a href="#forgot">Forgot Password?</a></p>
+
+    <hr>
+
+    <!-- Librarian Login -->
+    <h2 id="librarian">Librarian Login</h2>
+
+    <form>
+        <label>Username:</label>
+        <input type="text" placeholder="Enter librarian username" required>
+        <br><br>
+
+        <label>Password:</label>
+        <input type="password" placeholder="Enter password" required>
+        <br><br>
+
+        <button type="submit">Login</button>
+        <button type="reset">Clear</button>
+    </form>
+
+    <hr>
+
+    <!-- Forgot Password -->
+    <h2 id="forgot">Forgot Password</h2>
+
+    <form>
+        <label>University Email:</label>
+        <input type="email" placeholder="Enter your email">
+        <br><br>
+
+        <button type="submit">Reset Password</button>
+    </form>
+
+    <hr>
+
+    <!-- Search Books -->
+    <h2 id="search">Search for Books</h2>
+
+    <form>
+        <label>Enter Book Title / Author / Subject:</label>
+        <input type="text" placeholder="Search books">
+        <button type="submit">Search</button>
+    </form>
+
+    <h3>Available Books</h3>
+
+    <table border="1" cellpadding="10">
+        <tr>
+            <th>Book ID</th>
+            <th>Book Name</th>
+            <th>Author</th>
+            <th>Availability</th>
+        </tr>
+
+        <tr>
+            <td>101</td>
+            <td>Python Programming</td>
+            <td>Guido Rossum</td>
+            <td>Available</td>
+        </tr>
+
+        <tr>
+            <td>102</td>
+            <td>Web Technology</td>
+            <td>Jon Duckett</td>
+            <td>Available</td>
+        </tr>
+
+        <tr>
+            <td>103</td>
+            <td>Data Structures</td>
+            <td>Mark Allen Weiss</td>
+            <td>Not Available</td>
+        </tr>
+    </table>
+
+    <hr>
+
+    <!-- Reserve a Book -->
+    <h2 id="reserve">Reserve a Book</h2>
+
+    <form>
+        <label>Student ID:</label>
+        <input type="text" placeholder="Enter Student ID" required>
+        <br><br>
+
+        <label>Book ID:</label>
+        <input type="text" placeholder="Enter Book ID" required>
+        <br><br>
+
+        <label>Reservation Date:</label>
+        <input type="date">
+        <br><br>
+
+        <button type="submit">Reserve Book</button>
+    </form>
+
+    <hr>
+
+    <!-- Track Reservations -->
+    <h2 id="reservation">My Reservations</h2>
+
+    <table border="1" cellpadding="10">
+        <tr>
+            <th>Book Name</th>
+            <th>Reservation Status</th>
+        </tr>
+
+        <tr>
+            <td>Python Programming</td>
+            <td>Confirmed</td>
+        </tr>
+
+        <tr>
+            <td>Web Technology</td>
+            <td>Pending</td>
+        </tr>
+    </table>
+
+    <hr>
+
+    <!-- Manage Books -->
+    <h2 id="manage">Librarian - Manage Books</h2>
+
+    <form>
+        <label>Book ID:</label>
+        <input type="text" placeholder="Enter Book ID">
+        <br><br>
+
+        <label>Book Name:</label>
+        <input type="text" placeholder="Enter Book Name">
+        <br><br>
+
+        <label>Author:</label>
+        <input type="text" placeholder="Enter Author Name">
+        <br><br>
+
+        <label>Available Copies:</label>
+        <input type="number" min="0" placeholder="Enter copies">
+        <br><br>
+
+        <button type="submit">Add Book</button>
+        <button type="reset">Clear</button>
+    </form>
+
+    <hr>
+
+    <!-- Footer -->
+    <h3 align="center">Campus Library Book Reservation System</h3>
+    <p align="center">Thank You for Visiting Our Library!</p>
+
+</body>
+</html>
